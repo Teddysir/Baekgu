@@ -337,52 +337,7 @@
 ### 🔀 Merge Policy
 - 모든 변경 사항은 Pull Request 기반으로 병합
 - Jira Issue와 PR 연동하여 변경 이력 추적
-
-## 🧩 Feature Overview
-
-<table>
-  <tr>
-    <th align="center">공고 추천 이유</th>
-    <th align="center">분석리포트</th>
-    <th align="center">분석 리포트 가이드</th>
-    <th align="center">분석하러가기</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="README_IMG/GIF/공고추천이유.gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/분석리포트.gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/분석리포트가이드.gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/분석하러가기.gif" width="100%">
-    </td>
-  </tr>
-
-  <tr>
-    <th align="center">자기소개서 수정 요청</th>
-    <th align="center">자기소개서 초안 작성</th>
-    <th align="center">채팅 시연</th>
-    <th align="center">크레딧 결제</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="README_IMG/GIF/자기소개서%20수정%20요청.gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/자기소개서%20초안작성%20(1).gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/채팅시연.gif" width="100%">
-    </td>
-    <td align="center">
-      <img src="README_IMG/GIF/크레딧결제_2.gif" width="100%">
-    </td>
-  </tr>
-</table>
+  
 
 ### 🖥️ Screen Design (UI/UX)
 
